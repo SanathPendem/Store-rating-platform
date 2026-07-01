@@ -14,7 +14,6 @@ A full-stack web application designed for users to discover, rate, and manage st
 
 ## 📸 Screenshots
 
-*(Add your screenshots here before pushing!)*
 
 ### Admin Dashboard
 ![Admin Dashboard](./screenshots/admin-dashboard.png)
